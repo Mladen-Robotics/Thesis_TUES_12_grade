@@ -1,0 +1,26 @@
+---
+core-amsterdam:
+    username: admin
+    password: admin
+    platform: cisco_iol
+    hostname: 172.20.40.14
+core-bern:
+    username: admin
+    password: admin
+    platform: cisco_iol
+    hostname: 172.20.40.13
+core-frankfurt:
+    username: admin
+    password: admin
+    platform: cisco_iol
+    hostname: 172.20.40.11
+core-riga:
+    username: admin
+    password: admin
+    platform: cisco_iol
+    hostname: 172.20.40.12
+core-sofia:
+    username: admin
+    password: admin
+    platform: cisco_iol
+    hostname: 172.20.40.10

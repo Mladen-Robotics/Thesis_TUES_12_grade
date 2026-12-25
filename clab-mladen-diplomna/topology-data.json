@@ -1,0 +1,307 @@
+{
+  "name": "mladen-diplomna",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "mladen-diplomna-network",
+        "bridge": "br-2ca2676fa721",
+        "ipv4-subnet": "172.20.40.0/24",
+        "ipv4-gw": "172.20.40.1",
+        "external-access": true,
+        "ipam": {
+          "provider": "containerlab"
+        }
+      }
+    }
+  },
+  "ssh-pub-keys": ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIE7tDGJ/kVqgstskpCVos1V7hM865kk+usZuqkz3126d"],
+  "nodes": {
+    "core-amsterdam": {
+      "index": "0",
+      "shortname": "core-amsterdam",
+      "longname": "clab-mladen-diplomna-core-amsterdam",
+      "fqdn": "core-amsterdam.mladen-diplomna.io",
+      "group": "",
+      "labdir": "/home/labuser/.clab/mladen-diplomna/clab-mladen-diplomna/core-amsterdam",
+      "kind": "cisco_iol",
+      "image": "vrnetlab/cisco_iol:17.18.02",
+      "mgmt-net": "mladen-diplomna-network",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.40.14",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-2ca2676fa721",
+        "clab-node-group": "",
+        "clab-node-kind": "cisco_iol",
+        "clab-node-lab-dir": "/home/labuser/.clab/mladen-diplomna/clab-mladen-diplomna/core-amsterdam",
+        "clab-node-longname": "clab-mladen-diplomna-core-amsterdam",
+        "clab-node-name": "core-amsterdam",
+        "clab-node-type": "iol",
+        "clab-owner": "labuser",
+        "clab-topo-file": "/home/labuser/.clab/mladen-diplomna/mladen-diplomna.clab.yml",
+        "containerlab": "mladen-diplomna"
+      },
+      "port-bindings": [
+      ]
+    },
+    "core-bern": {
+      "index": "1",
+      "shortname": "core-bern",
+      "longname": "clab-mladen-diplomna-core-bern",
+      "fqdn": "core-bern.mladen-diplomna.io",
+      "group": "",
+      "labdir": "/home/labuser/.clab/mladen-diplomna/clab-mladen-diplomna/core-bern",
+      "kind": "cisco_iol",
+      "image": "vrnetlab/cisco_iol:17.18.02",
+      "mgmt-net": "mladen-diplomna-network",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.40.13",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-2ca2676fa721",
+        "clab-node-group": "",
+        "clab-node-kind": "cisco_iol",
+        "clab-node-lab-dir": "/home/labuser/.clab/mladen-diplomna/clab-mladen-diplomna/core-bern",
+        "clab-node-longname": "clab-mladen-diplomna-core-bern",
+        "clab-node-name": "core-bern",
+        "clab-node-type": "iol",
+        "clab-owner": "labuser",
+        "clab-topo-file": "/home/labuser/.clab/mladen-diplomna/mladen-diplomna.clab.yml",
+        "containerlab": "mladen-diplomna"
+      },
+      "port-bindings": [
+      ]
+    },
+    "core-frankfurt": {
+      "index": "2",
+      "shortname": "core-frankfurt",
+      "longname": "clab-mladen-diplomna-core-frankfurt",
+      "fqdn": "core-frankfurt.mladen-diplomna.io",
+      "group": "",
+      "labdir": "/home/labuser/.clab/mladen-diplomna/clab-mladen-diplomna/core-frankfurt",
+      "kind": "cisco_iol",
+      "image": "vrnetlab/cisco_iol:17.18.02",
+      "mgmt-net": "mladen-diplomna-network",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.40.11",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-2ca2676fa721",
+        "clab-node-group": "",
+        "clab-node-kind": "cisco_iol",
+        "clab-node-lab-dir": "/home/labuser/.clab/mladen-diplomna/clab-mladen-diplomna/core-frankfurt",
+        "clab-node-longname": "clab-mladen-diplomna-core-frankfurt",
+        "clab-node-name": "core-frankfurt",
+        "clab-node-type": "iol",
+        "clab-owner": "labuser",
+        "clab-topo-file": "/home/labuser/.clab/mladen-diplomna/mladen-diplomna.clab.yml",
+        "containerlab": "mladen-diplomna"
+      },
+      "port-bindings": [
+      ]
+    },
+    "core-riga": {
+      "index": "3",
+      "shortname": "core-riga",
+      "longname": "clab-mladen-diplomna-core-riga",
+      "fqdn": "core-riga.mladen-diplomna.io",
+      "group": "",
+      "labdir": "/home/labuser/.clab/mladen-diplomna/clab-mladen-diplomna/core-riga",
+      "kind": "cisco_iol",
+      "image": "vrnetlab/cisco_iol:17.18.02",
+      "mgmt-net": "mladen-diplomna-network",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.40.12",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-2ca2676fa721",
+        "clab-node-group": "",
+        "clab-node-kind": "cisco_iol",
+        "clab-node-lab-dir": "/home/labuser/.clab/mladen-diplomna/clab-mladen-diplomna/core-riga",
+        "clab-node-longname": "clab-mladen-diplomna-core-riga",
+        "clab-node-name": "core-riga",
+        "clab-node-type": "iol",
+        "clab-owner": "labuser",
+        "clab-topo-file": "/home/labuser/.clab/mladen-diplomna/mladen-diplomna.clab.yml",
+        "containerlab": "mladen-diplomna"
+      },
+      "port-bindings": [
+      ]
+    },
+    "core-sofia": {
+      "index": "4",
+      "shortname": "core-sofia",
+      "longname": "clab-mladen-diplomna-core-sofia",
+      "fqdn": "core-sofia.mladen-diplomna.io",
+      "group": "",
+      "labdir": "/home/labuser/.clab/mladen-diplomna/clab-mladen-diplomna/core-sofia",
+      "kind": "cisco_iol",
+      "image": "vrnetlab/cisco_iol:17.18.02",
+      "mgmt-net": "mladen-diplomna-network",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.40.10",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-2ca2676fa721",
+        "clab-node-group": "",
+        "clab-node-kind": "cisco_iol",
+        "clab-node-lab-dir": "/home/labuser/.clab/mladen-diplomna/clab-mladen-diplomna/core-sofia",
+        "clab-node-longname": "clab-mladen-diplomna-core-sofia",
+        "clab-node-name": "core-sofia",
+        "clab-node-type": "iol",
+        "clab-owner": "labuser",
+        "clab-topo-file": "/home/labuser/.clab/mladen-diplomna/mladen-diplomna.clab.yml",
+        "containerlab": "mladen-diplomna"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "endpoints": {
+        "a": {
+          "node": "core-frankfurt",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:33:5d:92",
+          "peer": "z"
+        },
+        "z": {
+          "node": "core-sofia",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:f5:44:fd",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "core-sofia",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:70:59:64",
+          "peer": "z"
+        },
+        "z": {
+          "node": "core-riga",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:67:67:ba",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "core-sofia",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:29:07:3e",
+          "peer": "z"
+        },
+        "z": {
+          "node": "core-bern",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:b1:e6:27",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "core-frankfurt",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:7e:24:7f",
+          "peer": "z"
+        },
+        "z": {
+          "node": "core-riga",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:80:70:48",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "core-riga",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:c3:6d:d2",
+          "peer": "z"
+        },
+        "z": {
+          "node": "core-bern",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:be:8b:bf",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "core-bern",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:19:d8:7d",
+          "peer": "z"
+        },
+        "z": {
+          "node": "core-amsterdam",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:a6:8c:09",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "core-amsterdam",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:94:a2:3a",
+          "peer": "z"
+        },
+        "z": {
+          "node": "core-frankfurt",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:9c:10:20",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "core-amsterdam",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:6d:08:bd",
+          "peer": "z"
+        },
+        "z": {
+          "node": "core-sofia",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:5b:8c:f7",
+          "peer": "a"
+        }
+      }
+    }
+  ]
+}

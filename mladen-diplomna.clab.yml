@@ -1,0 +1,42 @@
+name: mladen-diplomna
+
+mgmt:
+  network: mladen-diplomna-network
+  ipv4-subnet: 172.20.40.0/24
+
+topology:
+  nodes:
+    core-frankfurt:
+      kind: cisco_iol
+      type: iol
+      image: vrnetlab/cisco_iol:17.18.02
+      mgmt-ipv4: 172.20.40.11
+    core-riga:
+      kind: cisco_iol
+      type: iol
+      image: vrnetlab/cisco_iol:17.18.02
+      mgmt-ipv4: 172.20.40.12
+    core-bern:
+      kind: cisco_iol
+      type: iol
+      image: vrnetlab/cisco_iol:17.18.02
+      mgmt-ipv4: 172.20.40.13
+    core-amsterdam:
+      kind: cisco_iol
+      type: iol
+      image: vrnetlab/cisco_iol:17.18.02
+      mgmt-ipv4: 172.20.40.14
+    core-sofia:
+      kind: cisco_iol
+      type: iol
+      image: vrnetlab/cisco_iol:17.18.02
+      mgmt-ipv4: 172.20.40.10
+  links:
+    - endpoints: [ "core-frankfurt:e0/3", "core-sofia:e0/1" ]
+    - endpoints: [ "core-sofia:e0/2", "core-riga:e0/3" ]
+    - endpoints: [ "core-sofia:e0/3", "core-bern:e0/3" ]
+    - endpoints: [ "core-frankfurt:e0/1", "core-riga:e0/1" ]
+    - endpoints: [ "core-riga:e0/2", "core-bern:e0/2" ]
+    - endpoints: [ "core-bern:e0/1", "core-amsterdam:e0/1" ]
+    - endpoints: [ "core-amsterdam:e0/2", "core-frankfurt:e0/2" ]
+    - endpoints: [ "core-amsterdam:e0/3", "core-sofia:e1/0" ]

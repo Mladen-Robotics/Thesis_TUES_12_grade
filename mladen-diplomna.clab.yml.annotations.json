@@ -1,0 +1,67 @@
+{
+  "freeTextAnnotations": [],
+  "freeShapeAnnotations": [],
+  "trafficRateAnnotations": [],
+  "groupStyleAnnotations": [],
+  "networkNodeAnnotations": [],
+  "nodeAnnotations": [
+    {
+      "id": "core-frankfurt",
+      "position": {
+        "x": -40,
+        "y": 160
+      },
+      "icon": "pe",
+      "iconColor": "#02a4c5",
+      "interfacePattern": "e0/{n:1-3}, e1/{n:0-3}, e2/{n:0-3}, e3/{n:0-3}, e4/{n:0-3}, e5:{n:0-3}",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "core-riga",
+      "position": {
+        "x": 200,
+        "y": 160
+      },
+      "icon": "pe",
+      "iconColor": "#02a4c5",
+      "interfacePattern": "e0/{n:1-3}, e1/{n:0-3}, e2/{n:0-3}, e3/{n:0-3}, e4/{n:0-3}, e5:{n:0-3}",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "core-bern",
+      "position": {
+        "x": 200,
+        "y": 0
+      },
+      "icon": "pe",
+      "iconColor": "#02a4c5",
+      "interfacePattern": "e0/{n:1-3}, e1/{n:0-3}, e2/{n:0-3}, e3/{n:0-3}, e4/{n:0-3}, e5:{n:0-3}",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "core-amsterdam",
+      "position": {
+        "x": -40,
+        "y": 0
+      },
+      "icon": "pe",
+      "iconColor": "#02a4c5",
+      "interfacePattern": "e0/{n:1-3}, e1/{n:0-3}, e2/{n:0-3}, e3/{n:0-3}, e4/{n:0-3}, e5:{n:0-3}",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "core-sofia",
+      "position": {
+        "x": 80,
+        "y": 80
+      },
+      "icon": "pe",
+      "iconColor": "#02a4c5",
+      "interfacePattern": "e0/{n:1-3}, e1/{n:0-3}, e2/{n:0-3}, e3/{n:0-3}, e4/{n:0-3}, e5:{n:0-3}",
+      "iconCornerRadius": 0
+    }
+  ],
+  "edgeAnnotations": [],
+  "aliasEndpointAnnotations": [],
+  "viewerSettings": {}
+}
