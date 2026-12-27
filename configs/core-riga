@@ -1,8 +1,8 @@
 Building configuration...
 
-Current configuration : 1676 bytes
+Current configuration : 1884 bytes
 !
-! Last configuration change at 09:23:00 UTC Sun Dec 27 2026 by admin
+! Last configuration change at 09:57:36 UTC Sun Dec 27 2026 by admin
 !
 version 17.18
 service timestamps debug datetime msec
@@ -24,8 +24,8 @@ vrf definition clab-mgmt
  exit-address-family
 !         
 no aaa new-model
-!
-!
+!         
+!         
 !
 !
 !
@@ -45,10 +45,10 @@ ipv6 unicast-routing
 ipv6 cef
 !
 !
+!
+!
+!
 !         
-!
-!
-!
 !
 !
 !
@@ -67,10 +67,10 @@ username admin privilege 15 secret 9 $9$GkfBE/YULvHypE$F6CmijJlRK9QlzyCK.LuCxSl3
 !
 !
 !
-!         
+!
 ! 
 !
-!
+!         
 !
 !
 !
@@ -109,6 +109,14 @@ router ospf 1
  router-id 192.168.1.2
  passive-interface Loopback0
 !
+router bgp 3257
+ bgp router-id 192.168.1.2
+ bgp log-neighbor-changes
+ neighbor TO-RR peer-group
+ neighbor TO-RR remote-as 3257
+ neighbor TO-RR update-source Loopback0
+ neighbor 192.168.1.5 peer-group TO-RR
+!         
 ip forward-protocol nd
 !
 !
@@ -136,6 +144,6 @@ line vty 0 4
  transport input ssh
 !
 !
-!         
+!
 !
 end

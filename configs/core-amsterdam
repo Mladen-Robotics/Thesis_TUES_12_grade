@@ -1,14 +1,14 @@
 Building configuration...
 [OK]
-core-amsterdam(config-router)#do wr
-Building configuration...
-[OK]
+core-amsterdam(config-router)#
+core-amsterdam(config-router)#
+core-amsterdam(config-router)#
 core-amsterdam(config-router)#do sh run
 Building configuration...
 
-Current configuration : 1680 bytes
+Current configuration : 1888 bytes
 !
-! Last configuration change at 09:10:32 UTC Sun Dec 27 2026 by admin
+! Last configuration change at 09:59:03 UTC Sun Dec 27 2026 by admin
 !
 version 17.18
 service timestamps debug datetime msec
@@ -115,6 +115,14 @@ router ospf 1
  router-id 192.168.1.4
  passive-interface Loopback0
 !
+router bgp 3257
+ bgp router-id 192.168.1.4
+ bgp log-neighbor-changes
+ neighbor TO-RR peer-group
+ neighbor TO-RR remote-as 3257
+ neighbor TO-RR update-source Loopback0
+ neighbor 192.168.1.5 peer-group TO-RR
+!
 ip forward-protocol nd
 !
 !
@@ -142,6 +150,6 @@ line vty 0 4
  transport input ssh
 !
 !
-!         
+!
 !
 end

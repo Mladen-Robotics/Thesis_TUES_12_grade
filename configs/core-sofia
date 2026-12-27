@@ -1,8 +1,8 @@
 Building configuration...
 
-Current configuration : 1906 bytes
+Current configuration : 2294 bytes
 !
-! Last configuration change at 09:12:05 UTC Sun Dec 27 2026 by admin
+! Last configuration change at 09:58:55 UTC Sun Dec 27 2026 by admin
 !
 version 17.18
 service timestamps debug datetime msec
@@ -45,8 +45,8 @@ ipv6 unicast-routing
 ipv6 cef
 !
 !
-!
 !         
+!
 !
 !
 !
@@ -67,8 +67,8 @@ username admin privilege 15 secret 9 $9$oFqLhzC9HJWc8E$ms34uLQcCfljF89l.xTgJbjlV
 !
 !
 !
-!
 !         
+! 
 !
 !
 !
@@ -125,6 +125,18 @@ router ospf 1
  router-id 192.168.1.5
  passive-interface Loopback0
 !
+router bgp 3257
+ bgp router-id 192.168.1.5
+ bgp cluster-id 192.168.1.5
+ bgp log-neighbor-changes
+ neighbor RR-CLIENTS peer-group
+ neighbor RR-CLIENTS remote-as 3257
+ neighbor RR-CLIENTS update-source Loopback0
+ neighbor 192.168.1.1 peer-group RR-CLIENTS
+ neighbor 192.168.1.2 peer-group RR-CLIENTS
+ neighbor 192.168.1.3 peer-group RR-CLIENTS
+ neighbor 192.168.1.4 peer-group RR-CLIENTS
+!         
 ip forward-protocol nd
 !
 !
