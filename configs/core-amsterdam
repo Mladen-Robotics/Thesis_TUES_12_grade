@@ -1,14 +1,5 @@
-Building configuration...
-[OK]
-core-amsterdam(config-router)#
-core-amsterdam(config-router)#
-core-amsterdam(config-router)#
-core-amsterdam(config-router)#do sh run
-Building configuration...
-
-Current configuration : 1888 bytes
 !
-! Last configuration change at 09:59:03 UTC Sun Dec 27 2026 by admin
+! Last configuration change at 10:37:50 UTC Sun Dec 27 2026 by admin
 !
 version 17.18
 service timestamps debug datetime msec
@@ -57,6 +48,7 @@ ipv6 cef
 !
 !
 !
+mpls label protocol ldp
 !
 !
 !
@@ -68,12 +60,12 @@ memory free low-watermark processor 53651
 spanning-tree mode rapid-pvst
 !
 !
-username admin privilege 15 secret 9 $9$fiQ.5VFb4sixf.$8opWlFijcM3MITguth5KB4LTE6dUwCIo4BdW3oJLuBk
-!
+username admin privilege 15 secret 9 .5VFb4sixf.opWlFijcM3MITguth5KB4LTE6dUwCIo4BdW3oJLuBk
 !
 !
 !
 !         
+!
 ! 
 !
 !
@@ -102,14 +94,17 @@ interface Ethernet0/0
 interface Ethernet0/1
  ip address 192.168.0.26 255.255.255.252
  ip ospf 1 area 0
+ mpls ip
 !
 interface Ethernet0/2
  ip address 192.168.0.2 255.255.255.252
  ip ospf 1 area 0
+ mpls ip
 !
 interface Ethernet0/3
  ip address 192.168.0.29 255.255.255.252
  ip ospf 1 area 0
+ mpls ip
 !
 router ospf 1
  router-id 192.168.1.4
@@ -138,7 +133,7 @@ ipv6 route vrf clab-mgmt ::/0 Ethernet0/0
 control-plane
 !
 !
-!
+!         
 line con 0
  activation-character 13
  logging synchronous
