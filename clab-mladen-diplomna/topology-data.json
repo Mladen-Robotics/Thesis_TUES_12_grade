@@ -6,7 +6,7 @@
       "prefix": "clab",
       "mgmt": {
         "network": "mladen-diplomna-network",
-        "bridge": "br-2ca2676fa721",
+        "bridge": "br-869c4272b103",
         "ipv4-subnet": "172.20.40.0/24",
         "ipv4-gw": "172.20.40.1",
         "external-access": true,
@@ -16,7 +16,7 @@
       }
     }
   },
-  "ssh-pub-keys": ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIE7tDGJ/kVqgstskpCVos1V7hM865kk+usZuqkz3126d"],
+  "ssh-pub-keys": ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIE7tDGJ/kVqgstskpCVos1V7hM865kk+usZuqkz3126d","ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILZbkAYan6wk6rGZcnbNBKUTlMSRAX1KyV0J/6IUkw04"],
   "nodes": {
     "core-amsterdam": {
       "index": "0",
@@ -35,7 +35,9 @@
       "mgmt-ipv6-prefix-length": 0,
       "mac-address": "",
       "labels": {
-        "clab-mgmt-net-bridge": "br-2ca2676fa721",
+        "clab-git-branch": "dev",
+        "clab-git-hash": "b8aad8d",
+        "clab-mgmt-net-bridge": "br-869c4272b103",
         "clab-node-group": "",
         "clab-node-kind": "cisco_iol",
         "clab-node-lab-dir": "/home/labuser/.clab/mladen-diplomna/clab-mladen-diplomna/core-amsterdam",
@@ -66,7 +68,9 @@
       "mgmt-ipv6-prefix-length": 0,
       "mac-address": "",
       "labels": {
-        "clab-mgmt-net-bridge": "br-2ca2676fa721",
+        "clab-git-branch": "dev",
+        "clab-git-hash": "b8aad8d",
+        "clab-mgmt-net-bridge": "br-869c4272b103",
         "clab-node-group": "",
         "clab-node-kind": "cisco_iol",
         "clab-node-lab-dir": "/home/labuser/.clab/mladen-diplomna/clab-mladen-diplomna/core-bern",
@@ -97,7 +101,9 @@
       "mgmt-ipv6-prefix-length": 0,
       "mac-address": "",
       "labels": {
-        "clab-mgmt-net-bridge": "br-2ca2676fa721",
+        "clab-git-branch": "dev",
+        "clab-git-hash": "b8aad8d",
+        "clab-mgmt-net-bridge": "br-869c4272b103",
         "clab-node-group": "",
         "clab-node-kind": "cisco_iol",
         "clab-node-lab-dir": "/home/labuser/.clab/mladen-diplomna/clab-mladen-diplomna/core-frankfurt",
@@ -128,7 +134,9 @@
       "mgmt-ipv6-prefix-length": 0,
       "mac-address": "",
       "labels": {
-        "clab-mgmt-net-bridge": "br-2ca2676fa721",
+        "clab-git-branch": "dev",
+        "clab-git-hash": "b8aad8d",
+        "clab-mgmt-net-bridge": "br-869c4272b103",
         "clab-node-group": "",
         "clab-node-kind": "cisco_iol",
         "clab-node-lab-dir": "/home/labuser/.clab/mladen-diplomna/clab-mladen-diplomna/core-riga",
@@ -159,7 +167,9 @@
       "mgmt-ipv6-prefix-length": 0,
       "mac-address": "",
       "labels": {
-        "clab-mgmt-net-bridge": "br-2ca2676fa721",
+        "clab-git-branch": "dev",
+        "clab-git-hash": "b8aad8d",
+        "clab-mgmt-net-bridge": "br-869c4272b103",
         "clab-node-group": "",
         "clab-node-kind": "cisco_iol",
         "clab-node-lab-dir": "/home/labuser/.clab/mladen-diplomna/clab-mladen-diplomna/core-sofia",
@@ -180,13 +190,13 @@
         "a": {
           "node": "core-frankfurt",
           "interface": "eth3",
-          "mac": "aa:c1:ab:33:5d:92",
+          "mac": "aa:c1:ab:a5:06:35",
           "peer": "z"
         },
         "z": {
           "node": "core-sofia",
           "interface": "eth1",
-          "mac": "aa:c1:ab:f5:44:fd",
+          "mac": "aa:c1:ab:fd:6d:ae",
           "peer": "a"
         }
       }
@@ -196,13 +206,13 @@
         "a": {
           "node": "core-sofia",
           "interface": "eth2",
-          "mac": "aa:c1:ab:70:59:64",
+          "mac": "aa:c1:ab:69:3f:75",
           "peer": "z"
         },
         "z": {
           "node": "core-riga",
           "interface": "eth3",
-          "mac": "aa:c1:ab:67:67:ba",
+          "mac": "aa:c1:ab:fe:0e:04",
           "peer": "a"
         }
       }
@@ -212,13 +222,13 @@
         "a": {
           "node": "core-sofia",
           "interface": "eth3",
-          "mac": "aa:c1:ab:29:07:3e",
+          "mac": "aa:c1:ab:36:87:8b",
           "peer": "z"
         },
         "z": {
           "node": "core-bern",
           "interface": "eth3",
-          "mac": "aa:c1:ab:b1:e6:27",
+          "mac": "aa:c1:ab:66:96:c4",
           "peer": "a"
         }
       }
@@ -228,13 +238,13 @@
         "a": {
           "node": "core-frankfurt",
           "interface": "eth1",
-          "mac": "aa:c1:ab:7e:24:7f",
+          "mac": "aa:c1:ab:ab:13:96",
           "peer": "z"
         },
         "z": {
           "node": "core-riga",
           "interface": "eth1",
-          "mac": "aa:c1:ab:80:70:48",
+          "mac": "aa:c1:ab:59:12:7f",
           "peer": "a"
         }
       }
@@ -244,13 +254,13 @@
         "a": {
           "node": "core-riga",
           "interface": "eth2",
-          "mac": "aa:c1:ab:c3:6d:d2",
+          "mac": "aa:c1:ab:97:33:a0",
           "peer": "z"
         },
         "z": {
           "node": "core-bern",
           "interface": "eth2",
-          "mac": "aa:c1:ab:be:8b:bf",
+          "mac": "aa:c1:ab:43:b3:4d",
           "peer": "a"
         }
       }
@@ -260,13 +270,13 @@
         "a": {
           "node": "core-bern",
           "interface": "eth1",
-          "mac": "aa:c1:ab:19:d8:7d",
+          "mac": "aa:c1:ab:7e:2c:58",
           "peer": "z"
         },
         "z": {
           "node": "core-amsterdam",
           "interface": "eth1",
-          "mac": "aa:c1:ab:a6:8c:09",
+          "mac": "aa:c1:ab:a0:bc:7f",
           "peer": "a"
         }
       }
@@ -276,13 +286,13 @@
         "a": {
           "node": "core-amsterdam",
           "interface": "eth2",
-          "mac": "aa:c1:ab:94:a2:3a",
+          "mac": "aa:c1:ab:06:f4:9b",
           "peer": "z"
         },
         "z": {
           "node": "core-frankfurt",
           "interface": "eth2",
-          "mac": "aa:c1:ab:9c:10:20",
+          "mac": "aa:c1:ab:6a:67:b5",
           "peer": "a"
         }
       }
@@ -292,13 +302,13 @@
         "a": {
           "node": "core-amsterdam",
           "interface": "eth3",
-          "mac": "aa:c1:ab:6d:08:bd",
+          "mac": "aa:c1:ab:a2:dc:dd",
           "peer": "z"
         },
         "z": {
           "node": "core-sofia",
           "interface": "eth4",
-          "mac": "aa:c1:ab:5b:8c:f7",
+          "mac": "aa:c1:ab:a6:c0:09",
           "peer": "a"
         }
       }
